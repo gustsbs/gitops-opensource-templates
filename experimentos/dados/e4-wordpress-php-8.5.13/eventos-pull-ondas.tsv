@@ -1,0 +1,514 @@
+2026-11-28T16:41:02Z	wrk9	site-001-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:41:03Z	wrk9	site-002-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:41:03Z	wrk9	site-003-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:41:03Z	wrk8	site-004-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:33:46Z	wrk9	site-005-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:41:03Z	wrk8	site-006-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:41:05Z	wrk9	site-007-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:41:05Z	wrk9	site-008-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:41:05Z	wrk8	site-009-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:41:07Z	wrk9	site-010-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:41:08Z	wrk8	site-011-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:41:08Z	wrk8	site-012-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:41:09Z	wrk8	site-013-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:41:12Z	wrk13	site-014-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:41:10Z	wrk10	site-016-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:41:12Z	wrk13	site-017-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:41:11Z	wrk8	site-018-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:41:21Z	wrk11	site-019-prod	Successfully pulled image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" in 7.831s (7.832s including waiting). Image size: 56182673 bytes.
+2026-11-28T16:41:14Z	wrk13	site-020-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:41:15Z	wrk13	site-021-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:41:16Z	wrk13	site-022-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:41:14Z	wrk8	site-023-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:41:22Z	wrk11	site-024-prod	Successfully pulled image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" in 468ms (5.504s including waiting). Image size: 56182673 bytes.
+2026-11-28T16:41:15Z	wrk9	site-025-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:41:16Z	wrk8	site-026-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:41:17Z	wrk13	site-027-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:43:24Z	wrk11	site-028-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:43:26Z	wrk13	site-029-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:43:25Z	wrk13	site-030-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:43:23Z	wrk11	site-031-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:43:24Z	wrk11	site-032-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:43:25Z	wrk13	site-033-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:43:24Z	wrk11	site-034-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:43:26Z	wrk13	site-035-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:43:25Z	wrk11	site-036-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:43:26Z	wrk11	site-037-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:43:26Z	wrk11	site-038-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:43:29Z	wrk13	site-039-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:43:27Z	wrk11	site-040-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:43:27Z	wrk12	site-041-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:43:27Z	wrk11	site-043-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:43:28Z	wrk9	site-044-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:43:31Z	wrk13	site-045-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:43:29Z	wrk11	site-046-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:43:30Z	wrk11	site-047-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:43:30Z	wrk12	site-048-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:24:02Z	wrk10	glpi-hml	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.071s (1.071s including waiting). Image size: 326544092 bytes.
+2026-11-28T16:27:02Z	wrk12	glpi-hml	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.099s (1.099s including waiting). Image size: 326544092 bytes.
+2026-11-28T16:30:02Z	wrk10	glpi-hml	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.12s (1.12s including waiting). Image size: 326544092 bytes.
+2026-11-28T16:33:02Z	wrk10	glpi-hml	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.109s (1.109s including waiting). Image size: 326544092 bytes.
+2026-11-28T16:36:02Z	wrk12	glpi-hml	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.107s (1.107s including waiting). Image size: 326544092 bytes.
+2026-11-28T16:39:02Z	wrk12	glpi-hml	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.094s (1.094s including waiting). Image size: 326544092 bytes.
+2026-11-28T16:42:02Z	wrk11	glpi-hml	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.022s (1.023s including waiting). Image size: 326544092 bytes.
+2026-11-28T16:45:02Z	wrk11	glpi-hml	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.22s (1.22s including waiting). Image size: 326544092 bytes.
+2026-11-28T16:48:03Z	wrk10	glpi-hml	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.185s (2.334s including waiting). Image size: 326544092 bytes.
+2026-11-28T16:51:03Z	wrk11	glpi-hml	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.055s (2.003s including waiting). Image size: 326544092 bytes.
+2026-11-28T16:54:04Z	wrk11	glpi-hml	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.158s (3.14s including waiting). Image size: 326544092 bytes.
+2026-11-28T16:57:02Z	wrk11	glpi-hml	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.069s (1.069s including waiting). Image size: 326544092 bytes.
+2026-11-28T17:00:05Z	wrk11	glpi-hml	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.261s (3.487s including waiting). Image size: 326544092 bytes.
+2026-11-28T17:03:02Z	wrk10	glpi-hml	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.233s (1.233s including waiting). Image size: 326544092 bytes.
+2026-11-28T17:06:03Z	wrk10	glpi-hml	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.176s (2.065s including waiting). Image size: 326544092 bytes.
+2026-11-28T17:09:02Z	wrk10	glpi-hml	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.082s (1.083s including waiting). Image size: 326544092 bytes.
+2026-11-28T17:12:03Z	wrk10	glpi-hml	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.016s (1.994s including waiting). Image size: 326544092 bytes.
+2026-11-28T17:15:05Z	wrk11	glpi-hml	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.263s (3.438s including waiting). Image size: 326544092 bytes.
+2026-11-28T17:18:02Z	wrk11	glpi-hml	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.055s (1.055s including waiting). Image size: 326544092 bytes.
+2026-11-28T17:21:03Z	wrk11	glpi-hml	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.006s (1.997s including waiting). Image size: 326544092 bytes.
+2026-11-28T16:24:04Z	wrk10	glpi-prod	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.047s (2.861s including waiting). Image size: 326544092 bytes.
+2026-11-28T16:27:03Z	wrk12	glpi-prod	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.053s (2.079s including waiting). Image size: 326544092 bytes.
+2026-11-28T16:30:03Z	wrk12	glpi-prod	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.05s (1.892s including waiting). Image size: 326544092 bytes.
+2026-11-28T16:33:02Z	wrk11	glpi-prod	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.048s (1.048s including waiting). Image size: 326544092 bytes.
+2026-11-28T16:36:02Z	wrk10	glpi-prod	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.063s (1.063s including waiting). Image size: 326544092 bytes.
+2026-11-28T16:39:04Z	wrk12	glpi-prod	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.096s (3.046s including waiting). Image size: 326544092 bytes.
+2026-11-28T16:42:03Z	wrk11	glpi-prod	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.018s (1.902s including waiting). Image size: 326544092 bytes.
+2026-11-28T16:45:02Z	wrk12	glpi-prod	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.072s (1.072s including waiting). Image size: 326544092 bytes.
+2026-11-28T16:48:03Z	wrk11	glpi-prod	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.199s (1.199s including waiting). Image size: 326544092 bytes.
+2026-11-28T16:51:02Z	wrk11	glpi-prod	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.145s (1.145s including waiting). Image size: 326544092 bytes.
+2026-11-28T16:54:02Z	wrk11	glpi-prod	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.185s (1.185s including waiting). Image size: 326544092 bytes.
+2026-11-28T16:57:03Z	wrk11	glpi-prod	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.102s (1.747s including waiting). Image size: 326544092 bytes.
+2026-11-28T17:00:04Z	wrk11	glpi-prod	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.124s (2.306s including waiting). Image size: 326544092 bytes.
+2026-11-28T17:03:03Z	wrk10	glpi-prod	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.23s (2.258s including waiting). Image size: 326544092 bytes.
+2026-11-28T17:06:02Z	wrk10	glpi-prod	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.09s (1.091s including waiting). Image size: 326544092 bytes.
+2026-11-28T17:09:03Z	wrk10	glpi-prod	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.038s (2.031s including waiting). Image size: 326544092 bytes.
+2026-11-28T17:12:02Z	wrk10	glpi-prod	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.163s (1.163s including waiting). Image size: 326544092 bytes.
+2026-11-28T17:15:02Z	wrk11	glpi-prod	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.227s (1.227s including waiting). Image size: 326544092 bytes.
+2026-11-28T17:18:02Z	wrk12	glpi-prod	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.034s (1.035s including waiting). Image size: 326544092 bytes.
+2026-11-28T17:21:02Z	wrk11	glpi-prod	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.134s (1.134s including waiting). Image size: 326544092 bytes.
+2026-11-28T16:24:03Z	wrk10	glpi-teste	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.4-build-27" in 1.035s (1.905s including waiting). Image size: 326544092 bytes.
+2026-11-28T16:27:02Z	wrk10	glpi-teste	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.4-build-27" in 1.113s (1.113s including waiting). Image size: 326544092 bytes.
+2026-11-28T16:30:02Z	wrk12	glpi-teste	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.4-build-27" in 1.093s (1.093s including waiting). Image size: 326544092 bytes.
+2026-11-28T16:33:03Z	wrk11	glpi-teste	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.4-build-27" in 1.021s (1.931s including waiting). Image size: 326544092 bytes.
+2026-11-28T16:36:03Z	wrk12	glpi-teste	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.4-build-27" in 1.077s (1.926s including waiting). Image size: 326544092 bytes.
+2026-11-28T16:39:03Z	wrk12	glpi-teste	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.4-build-27" in 1.104s (2.106s including waiting). Image size: 326544092 bytes.
+2026-11-28T16:42:04Z	wrk11	glpi-teste	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.4-build-27" in 1.027s (2.704s including waiting). Image size: 326544092 bytes.
+2026-11-28T16:45:02Z	wrk10	glpi-teste	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.4-build-27" in 1.223s (1.223s including waiting). Image size: 326544092 bytes.
+2026-11-28T16:48:02Z	wrk10	glpi-teste	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.4-build-27" in 1.253s (1.253s including waiting). Image size: 326544092 bytes.
+2026-11-28T16:51:02Z	wrk10	glpi-teste	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.4-build-27" in 1.139s (1.139s including waiting). Image size: 326544092 bytes.
+2026-11-28T16:54:03Z	wrk11	glpi-teste	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.4-build-27" in 1.109s (2.161s including waiting). Image size: 326544092 bytes.
+2026-11-28T16:57:04Z	wrk11	glpi-teste	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.4-build-27" in 1.056s (2.72s including waiting). Image size: 326544092 bytes.
+2026-11-28T17:00:03Z	wrk11	glpi-teste	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.4-build-27" in 1.26s (1.26s including waiting). Image size: 326544092 bytes.
+2026-11-28T17:03:02Z	wrk11	glpi-teste	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.4-build-27" in 1.158s (1.158s including waiting). Image size: 326544092 bytes.
+2026-11-28T17:06:04Z	wrk10	glpi-teste	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.4-build-27" in 1.107s (3.087s including waiting). Image size: 326544092 bytes.
+2026-11-28T17:09:04Z	wrk10	glpi-teste	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.4-build-27" in 1.041s (2.985s including waiting). Image size: 326544092 bytes.
+2026-11-28T17:12:02Z	wrk11	glpi-teste	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.4-build-27" in 1.018s (1.018s including waiting). Image size: 326544092 bytes.
+2026-11-28T17:15:04Z	wrk11	glpi-teste	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.4-build-27" in 1.275s (2.264s including waiting). Image size: 326544092 bytes.
+2026-11-28T17:18:03Z	wrk12	glpi-teste	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.4-build-27" in 1.063s (1.949s including waiting). Image size: 326544092 bytes.
+2026-11-28T17:21:02Z	wrk10	glpi-teste	Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.4-build-27" in 1.135s (1.135s including waiting). Image size: 326544092 bytes.
+2026-11-28T16:43:32Z	wrk9	site-049-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:43:31Z	wrk11	site-050-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:25:24Z	wrk8	site-051-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.12-v1.0" already present on machine
+2026-11-28T16:26:07Z	wrk10	site-051-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.12-v1.0" already present on machine
+2026-11-28T16:25:24Z	wrk12	site-051-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.12-v1.0" already present on machine
+2026-11-28T16:44:20Z	wrk10	site-051-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:00:27Z	wrk9	site-051-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:43:37Z	wrk8	site-051-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:43:39Z	wrk11	site-051-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:44:20Z	wrk12	site-051-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:14:34Z	wrk8	site-051-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:59:36Z	wrk10	site-051-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:43:33Z	wrk13	site-051-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:43:32Z	wrk9	site-051-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:59:37Z	wrk8	site-051-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:14:34Z	wrk10	site-051-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:14:34Z	wrk9	site-051-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:33:44Z	wrk9	site-052-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:43:34Z	wrk9	site-053-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:43:35Z	wrk11	site-054-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:45:47Z	wrk13	site-055-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:45:47Z	wrk13	site-056-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:45:48Z	wrk13	site-057-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:45:48Z	wrk13	site-058-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:45:49Z	wrk13	site-059-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:45:51Z	wrk13	site-060-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:45:54Z	wrk13	site-061-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:45:54Z	wrk13	site-062-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:45:55Z	wrk13	site-063-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:45:55Z	wrk13	site-064-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:45:55Z	wrk13	site-065-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:45:58Z	wrk13	site-066-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:45:57Z	wrk13	site-067-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:45:58Z	wrk13	site-068-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:45:53Z	wrk9	site-069-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:45:58Z	wrk13	site-070-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:45:58Z	wrk13	site-071-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:45:59Z	wrk13	site-073-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:45:54Z	wrk10	site-074-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:45:55Z	wrk10	site-075-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:45:56Z	wrk9	site-077-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:45:59Z	wrk13	site-078-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:46:00Z	wrk13	site-079-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:45:59Z	wrk12	site-080-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:45:58Z	wrk9	site-082-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:48:06Z	wrk13	site-083-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:48:08Z	wrk13	site-084-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:48:09Z	wrk13	site-087-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:48:09Z	wrk13	site-088-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:48:11Z	wrk13	site-089-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:48:11Z	wrk13	site-090-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:48:08Z	wrk10	site-091-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:48:10Z	wrk12	site-092-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:48:10Z	wrk10	site-093-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:48:13Z	wrk13	site-094-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:48:13Z	wrk11	site-095-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:48:13Z	wrk9	site-096-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:48:15Z	wrk10	site-097-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:48:22Z	wrk9	site-097-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:48:12Z	wrk8	site-098-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:48:14Z	wrk9	site-099-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:48:18Z	wrk13	site-100-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:48:16Z	wrk13	site-101-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:48:15Z	wrk10	site-102-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:48:15Z	wrk8	site-103-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:48:16Z	wrk9	site-104-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:48:18Z	wrk13	site-105-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:48:16Z	wrk10	site-106-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:48:18Z	wrk9	site-107-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:48:18Z	wrk9	site-108-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:48:18Z	wrk9	site-109-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:50:26Z	wrk8	site-110-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:50:27Z	wrk8	site-112-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:50:27Z	wrk8	site-113-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:50:28Z	wrk9	site-114-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:50:28Z	wrk8	site-115-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:50:30Z	wrk8	site-116-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:50:31Z	wrk9	site-117-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:50:32Z	wrk13	site-118-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:50:31Z	wrk11	site-119-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:50:32Z	wrk9	site-120-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:50:32Z	wrk8	site-121-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:50:34Z	wrk13	site-122-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:50:33Z	wrk11	site-123-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:50:33Z	wrk11	site-124-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:50:34Z	wrk11	site-126-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:50:36Z	wrk8	site-127-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:50:37Z	wrk8	site-128-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:50:37Z	wrk9	site-129-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:50:38Z	wrk13	site-131-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:50:38Z	wrk11	site-132-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:50:38Z	wrk11	site-133-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:50:40Z	wrk13	site-134-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:50:39Z	wrk9	site-135-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:50:41Z	wrk9	site-136-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:50:41Z	wrk9	site-137-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:52:55Z	wrk11	site-138-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:52:55Z	wrk11	site-139-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:52:56Z	wrk11	site-140-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:52:55Z	wrk8	site-141-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:52:56Z	wrk11	site-142-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:52:57Z	wrk13	site-143-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:52:57Z	wrk9	site-144-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:52:59Z	wrk13	site-145-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:52:58Z	wrk9	site-147-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:53:01Z	wrk13	site-148-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:53:00Z	wrk11	site-149-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:53:02Z	wrk8	site-150-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:53:03Z	wrk9	site-151-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:53:05Z	wrk9	site-152-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:53:02Z	wrk8	site-153-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:53:04Z	wrk9	site-154-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:53:05Z	wrk11	site-155-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:53:05Z	wrk11	site-156-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:53:07Z	wrk11	site-157-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:53:07Z	wrk9	site-158-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:53:09Z	wrk13	site-159-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:53:08Z	wrk9	site-160-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:53:07Z	wrk9	site-161-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:53:10Z	wrk13	site-162-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:53:10Z	wrk13	site-163-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:55:26Z	wrk9	site-164-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:55:27Z	wrk9	site-165-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:55:29Z	wrk9	site-166-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:55:29Z	wrk9	site-167-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:55:29Z	wrk8	site-168-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:55:30Z	wrk9	site-169-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:55:30Z	wrk8	site-170-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:55:32Z	wrk9	site-171-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:55:31Z	wrk11	site-173-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:55:32Z	wrk13	site-174-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:55:32Z	wrk8	site-175-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:55:34Z	wrk9	site-176-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:55:36Z	wrk13	site-177-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:55:36Z	wrk9	site-178-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:55:36Z	wrk11	site-179-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:55:39Z	wrk13	site-180-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:55:37Z	wrk11	site-181-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:41:12Z	wrk12	site-182-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:09:06Z	wrk11	site-182-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:48:40Z	wrk12	site-182-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:35:31Z	wrk10	site-182-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:34:54Z	wrk9	site-182-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:48:56Z	wrk11	site-182-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:35:45Z	wrk8	site-182-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:12:56Z	wrk12	site-182-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:34:44Z	wrk13	site-182-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:55:37Z	wrk11	site-183-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:55:37Z	wrk8	site-184-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:55:40Z	wrk9	site-185-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:55:41Z	wrk9	site-186-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:55:40Z	wrk9	site-187-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:55:40Z	wrk9	site-188-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:55:41Z	wrk13	site-189-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:55:40Z	wrk8	site-190-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:57:51Z	wrk9	site-191-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:57:52Z	wrk11	site-192-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:57:53Z	wrk9	site-193-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:57:55Z	wrk9	site-194-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:57:55Z	wrk9	site-195-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:57:58Z	wrk11	site-196-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:57:58Z	wrk9	site-197-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:57:59Z	wrk9	site-198-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:58:00Z	wrk9	site-199-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:58:00Z	wrk9	site-200-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:58:01Z	wrk9	site-201-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:58:02Z	wrk13	site-202-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:56:02Z	wrk13	site-203-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.12-v1.0" already present on machine
+2026-11-28T17:13:53Z	wrk10	site-203-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:58:02Z	wrk8	site-205-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:58:03Z	wrk8	site-206-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:58:06Z	wrk13	site-207-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:58:07Z	wrk13	site-208-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:58:06Z	wrk11	site-209-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:58:08Z	wrk8	site-210-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:58:09Z	wrk11	site-211-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:58:07Z	wrk8	site-212-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:58:09Z	wrk8	site-213-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:58:11Z	wrk13	site-214-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:58:10Z	wrk11	site-215-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:58:11Z	wrk8	site-217-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:59:22Z	wrk9	site-218-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:59:22Z	wrk8	site-219-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:59:24Z	wrk9	site-220-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:59:25Z	wrk11	site-221-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:59:25Z	wrk13	site-222-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:59:26Z	wrk11	site-223-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:59:28Z	wrk13	site-224-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:59:27Z	wrk11	site-225-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:59:28Z	wrk11	site-226-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:59:30Z	wrk13	site-227-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:59:29Z	wrk11	site-228-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:59:30Z	wrk8	site-229-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:59:31Z	wrk13	site-230-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:59:31Z	wrk8	site-231-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:59:31Z	wrk8	site-232-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:59:32Z	wrk8	site-233-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:59:34Z	wrk13	site-234-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:59:33Z	wrk11	site-235-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:59:34Z	wrk9	site-236-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:59:36Z	wrk11	site-237-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:59:36Z	wrk8	site-238-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:59:36Z	wrk10	site-239-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:59:37Z	wrk8	site-240-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:59:37Z	wrk11	site-241-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:59:38Z	wrk13	site-242-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:01:50Z	wrk13	site-243-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:01:50Z	wrk13	site-244-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:01:51Z	wrk13	site-245-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:01:52Z	wrk11	site-246-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:01:53Z	wrk13	site-247-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:01:54Z	wrk11	site-248-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:01:55Z	wrk11	site-249-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:01:55Z	wrk8	site-250-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:01:59Z	wrk13	site-251-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:01:59Z	wrk9	site-252-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:02:01Z	wrk9	site-253-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:02:01Z	wrk13	site-254-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:02:01Z	wrk8	site-255-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:02:02Z	wrk9	site-256-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:02:02Z	wrk13	site-257-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:02:02Z	wrk13	site-258-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:02:04Z	wrk13	site-259-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:02:05Z	wrk13	site-260-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:02:03Z	wrk8	site-261-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:02:06Z	wrk13	site-262-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:02:07Z	wrk13	site-263-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:02:07Z	wrk13	site-264-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:02:07Z	wrk9	site-265-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:02:08Z	wrk13	site-266-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:02:09Z	wrk9	site-267-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:03:18Z	wrk11	site-269-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:03:18Z	wrk9	site-270-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:03:19Z	wrk11	site-271-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:03:21Z	wrk11	site-272-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:03:20Z	wrk11	site-273-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:03:20Z	wrk10	site-274-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:03:21Z	wrk9	site-275-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:03:22Z	wrk11	site-276-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:03:23Z	wrk9	site-277-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:03:24Z	wrk9	site-278-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:03:24Z	wrk10	site-279-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:03:24Z	wrk10	site-280-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:03:25Z	wrk8	site-281-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:03:25Z	wrk8	site-282-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:03:28Z	wrk13	site-283-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:03:30Z	wrk13	site-284-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:03:31Z	wrk13	site-285-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:03:31Z	wrk9	site-286-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:03:33Z	wrk13	site-287-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:03:34Z	wrk13	site-288-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:03:32Z	wrk9	site-289-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:03:31Z	wrk10	site-290-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:03:35Z	wrk13	site-291-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:03:33Z	wrk9	site-292-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:03:33Z	wrk10	site-293-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:05:42Z	wrk9	site-294-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:05:42Z	wrk8	site-295-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:05:43Z	wrk9	site-296-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:05:44Z	wrk8	site-298-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:05:44Z	wrk9	site-299-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:05:44Z	wrk8	site-300-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:05:45Z	wrk8	site-301-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:05:46Z	wrk13	site-302-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:05:46Z	wrk11	site-304-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:05:48Z	wrk13	site-305-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:05:47Z	wrk9	site-306-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:05:48Z	wrk8	site-307-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:05:47Z	wrk10	site-308-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:05:48Z	wrk10	site-309-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:05:51Z	wrk9	site-311-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:05:52Z	wrk9	site-310-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:05:54Z	wrk13	site-312-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:05:56Z	wrk13	site-313-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:05:55Z	wrk13	site-314-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:05:56Z	wrk13	site-315-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:05:55Z	wrk13	site-316-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:05:54Z	wrk8	site-317-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:05:54Z	wrk11	site-318-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:05:55Z	wrk9	site-319-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:05:56Z	wrk11	site-320-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:08:05Z	wrk8	site-321-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:08:08Z	wrk9	site-322-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:08:08Z	wrk9	site-323-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:08:09Z	wrk9	site-324-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:08:10Z	wrk9	site-325-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:08:12Z	wrk10	site-326-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:08:18Z	wrk8	site-326-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:08:11Z	wrk13	site-327-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:08:13Z	wrk13	site-328-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:08:12Z	wrk9	site-329-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:08:13Z	wrk10	site-330-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:08:13Z	wrk10	site-331-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:08:14Z	wrk10	site-332-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:08:16Z	wrk8	site-333-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:08:17Z	wrk9	site-334-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:08:19Z	wrk13	site-335-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:08:18Z	wrk9	site-336-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:08:20Z	wrk11	site-337-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:08:25Z	wrk13	site-338-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:08:22Z	wrk13	site-339-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:08:24Z	wrk13	site-340-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:08:25Z	wrk13	site-341-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:08:21Z	wrk8	site-342-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:08:24Z	wrk9	site-343-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:08:26Z	wrk8	site-344-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:08:25Z	wrk9	site-345-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:10:32Z	wrk11	site-346-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:10:34Z	wrk13	site-347-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:10:33Z	wrk11	site-348-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:10:36Z	wrk13	site-349-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:10:37Z	wrk13	site-350-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:10:38Z	wrk13	site-351-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:10:38Z	wrk11	site-352-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:10:38Z	wrk11	site-353-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:10:39Z	wrk9	site-354-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:10:39Z	wrk11	site-355-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:10:39Z	wrk11	site-356-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:10:40Z	wrk11	site-357-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:10:40Z	wrk9	site-358-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:10:42Z	wrk11	site-360-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:10:41Z	wrk11	site-361-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:10:40Z	wrk9	site-362-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:10:42Z	wrk9	site-363-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:10:42Z	wrk9	site-364-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:10:42Z	wrk9	site-365-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:10:44Z	wrk9	site-366-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:10:43Z	wrk8	site-367-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:10:43Z	wrk9	site-368-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:10:49Z	wrk13	site-369-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:10:49Z	wrk11	site-370-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:10:51Z	wrk13	site-371-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:13:06Z	wrk13	site-372-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:13:08Z	wrk13	site-373-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:13:09Z	wrk13	site-375-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:13:10Z	wrk13	site-377-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:13:14Z	wrk10	site-378-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:13:29Z	wrk8	site-378-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:13:11Z	wrk8	site-379-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:13:11Z	wrk10	site-380-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:13:12Z	wrk9	site-382-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:13:14Z	wrk13	site-383-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:13:14Z	wrk8	site-384-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:13:16Z	wrk13	site-385-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:13:16Z	wrk9	site-386-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:13:16Z	wrk9	site-387-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:13:16Z	wrk10	site-388-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:13:17Z	wrk8	site-389-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:13:20Z	wrk13	site-390-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:13:18Z	wrk8	site-391-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:13:19Z	wrk8	site-392-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:13:22Z	wrk13	site-393-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:13:20Z	wrk10	site-394-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:13:22Z	wrk9	site-395-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:13:22Z	wrk8	site-396-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:13:22Z	wrk10	site-397-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:13:24Z	wrk11	site-398-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:13:24Z	wrk13	site-399-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:15:46Z	wrk11	site-400-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:15:47Z	wrk11	site-401-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:15:48Z	wrk13	site-402-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:15:48Z	wrk13	site-403-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:15:48Z	wrk11	site-404-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:15:50Z	wrk11	site-405-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:15:50Z	wrk11	site-406-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:15:52Z	wrk13	site-407-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:15:55Z	wrk13	site-408-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:15:53Z	wrk11	site-409-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:15:55Z	wrk13	site-410-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:15:54Z	wrk11	site-411-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:15:56Z	wrk11	site-412-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:15:57Z	wrk11	site-413-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:15:57Z	wrk11	site-414-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:15:59Z	wrk13	site-415-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:15:57Z	wrk11	site-416-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:15:57Z	wrk10	site-417-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:16:00Z	wrk13	site-418-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:16:02Z	wrk13	site-419-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:16:02Z	wrk13	site-420-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:16:02Z	wrk13	site-421-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:16:01Z	wrk9	site-423-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:16:01Z	wrk11	site-424-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:16:02Z	wrk13	site-425-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:18:12Z	wrk11	site-426-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:18:12Z	wrk13	site-427-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:18:14Z	wrk13	site-428-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:18:14Z	wrk13	site-429-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:18:14Z	wrk9	site-430-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:18:14Z	wrk11	site-431-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:18:14Z	wrk10	site-432-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:18:15Z	wrk9	site-433-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:18:15Z	wrk10	site-434-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:18:16Z	wrk9	site-435-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:31:16Z	wrk10	portal-prod	Successfully pulled image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" in 6.097s (6.097s including waiting). Image size: 56182673 bytes.
+2026-11-28T17:03:29Z	wrk11	portal-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:31:07Z	wrk13	portal-prod	Successfully pulled image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" in 8.866s (8.866s including waiting). Image size: 56182673 bytes.
+2026-11-28T16:31:02Z	wrk8	portal-prod	Successfully pulled image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" in 6.11s (6.11s including waiting). Image size: 56182673 bytes.
+2026-11-28T16:31:22Z	wrk12	portal-prod	Successfully pulled image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" in 6.222s (6.222s including waiting). Image size: 56182673 bytes.
+2026-11-28T16:44:17Z	wrk11	portal-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T16:31:09Z	wrk9	portal-prod	Successfully pulled image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" in 9.63s (9.63s including waiting). Image size: 56182673 bytes.
+2026-11-28T17:12:08Z	wrk11	portal-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:18:17Z	wrk11	site-436-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:18:17Z	wrk11	site-438-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:18:19Z	wrk13	site-439-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:18:20Z	wrk13	site-440-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:18:18Z	wrk8	site-441-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:18:21Z	wrk9	site-442-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine
+2026-11-28T17:18:20Z	wrk11	site-443-prod	Container image "registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0" already present on machine

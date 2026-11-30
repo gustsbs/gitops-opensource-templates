@@ -1,0 +1,162 @@
+HORA                   TIPO     MOTIVO              OBJETO                         MSG
+2026-11-28T18:48:00Z   Normal   SuccessfulCreate    glpi-cron-29931528         Created pod: glpi-cron-29931528-kd4fg
+2026-11-28T18:48:00Z   Normal   Scheduled           glpi-cron-29931528-kd4fg   Successfully assigned glpi-prod/glpi-cron-29931528-kd4fg to wrk11
+2026-11-28T18:48:01Z   Normal   Pulling             glpi-cron-29931528-kd4fg   Pulling image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5"
+2026-11-28T18:48:03Z   Normal   Pulled              glpi-cron-29931528-kd4fg   Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.026s (1.791s including waiting). Image size: 326544092 bytes.
+2026-11-28T18:48:03Z   Normal   Started             glpi-cron-29931528-kd4fg   Started container cron
+2026-11-28T18:48:03Z   Normal   Created             glpi-cron-29931528-kd4fg   Created container: cron
+2026-11-28T18:48:07Z   Normal   Completed           glpi-cron-29931528         Job completed
+2026-11-28T18:51:00Z   Normal   Scheduled           glpi-cron-29931531-hgwgf   Successfully assigned glpi-prod/glpi-cron-29931531-hgwgf to wrk11
+2026-11-28T18:51:00Z   Normal   SuccessfulCreate    glpi-cron-29931531         Created pod: glpi-cron-29931531-hgwgf
+2026-11-28T18:51:01Z   Normal   Pulling             glpi-cron-29931531-hgwgf   Pulling image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5"
+2026-11-28T18:51:04Z   Normal   Started             glpi-cron-29931531-hgwgf   Started container cron
+2026-11-28T18:51:04Z   Normal   Pulled              glpi-cron-29931531-hgwgf   Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.008s (2.717s including waiting). Image size: 326544092 bytes.
+2026-11-28T18:51:04Z   Normal   Created             glpi-cron-29931531-hgwgf   Created container: cron
+2026-11-28T18:51:07Z   Normal   Completed           glpi-cron-29931531         Job completed
+2026-11-28T18:54:00Z   Normal   Scheduled           glpi-cron-29931534-z628t   Successfully assigned glpi-prod/glpi-cron-29931534-z628t to wrk11
+2026-11-28T18:54:00Z   Normal   SuccessfulCreate    glpi-cron-29931534         Created pod: glpi-cron-29931534-z628t
+2026-11-28T18:54:01Z   Normal   Pulling             glpi-cron-29931534-z628t   Pulling image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5"
+2026-11-28T18:54:03Z   Normal   Pulled              glpi-cron-29931534-z628t   Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.015s (1.901s including waiting). Image size: 326544092 bytes.
+2026-11-28T18:54:03Z   Normal   Created             glpi-cron-29931534-z628t   Created container: cron
+2026-11-28T18:54:03Z   Normal   Started             glpi-cron-29931534-z628t   Started container cron
+2026-11-28T18:54:07Z   Normal   Completed           glpi-cron-29931534         Job completed
+2026-11-28T18:57:00Z   Normal   Scheduled           glpi-cron-29931537-6qwkx   Successfully assigned glpi-prod/glpi-cron-29931537-6qwkx to wrk10
+2026-11-28T18:57:00Z   Normal   SuccessfulCreate    glpi-cron-29931537         Created pod: glpi-cron-29931537-6qwkx
+2026-11-28T18:57:01Z   Normal   Pulling             glpi-cron-29931537-6qwkx   Pulling image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5"
+2026-11-28T18:57:02Z   Normal   Pulled              glpi-cron-29931537-6qwkx   Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.125s (1.125s including waiting). Image size: 326544092 bytes.
+2026-11-28T18:57:02Z   Normal   Created             glpi-cron-29931537-6qwkx   Created container: cron
+2026-11-28T18:57:02Z   Normal   Started             glpi-cron-29931537-6qwkx   Started container cron
+2026-11-28T18:57:06Z   Normal   Completed           glpi-cron-29931537         Job completed
+2026-11-28T19:00:00Z   Normal   Scheduled           glpi-cron-29931540-ltwzd   Successfully assigned glpi-prod/glpi-cron-29931540-ltwzd to wrk11
+2026-11-28T19:00:00Z   Normal   SuccessfulCreate    glpi-cron-29931540         Created pod: glpi-cron-29931540-ltwzd
+2026-11-28T19:00:01Z   Normal   Pulling             glpi-cron-29931540-ltwzd   Pulling image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5"
+2026-11-28T19:00:04Z   Normal   Pulled              glpi-cron-29931540-ltwzd   Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.22s (2.566s including waiting). Image size: 326544092 bytes.
+2026-11-28T19:00:04Z   Normal   Created             glpi-cron-29931540-ltwzd   Created container: cron
+2026-11-28T19:00:04Z   Normal   Started             glpi-cron-29931540-ltwzd   Started container cron
+2026-11-28T19:00:08Z   Normal   Completed           glpi-cron-29931540         Job completed
+2026-11-28T19:03:00Z   Normal   SuccessfulCreate    glpi-cron-29931543         Created pod: glpi-cron-29931543-lf4qb
+2026-11-28T19:03:00Z   Normal   Scheduled           glpi-cron-29931543-lf4qb   Successfully assigned glpi-prod/glpi-cron-29931543-lf4qb to wrk10
+2026-11-28T19:03:01Z   Normal   Pulling             glpi-cron-29931543-lf4qb   Pulling image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5"
+2026-11-28T19:03:02Z   Normal   Pulled              glpi-cron-29931543-lf4qb   Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.092s (1.092s including waiting). Image size: 326544092 bytes.
+2026-11-28T19:03:02Z   Normal   Created             glpi-cron-29931543-lf4qb   Created container: cron
+2026-11-28T19:03:02Z   Normal   Started             glpi-cron-29931543-lf4qb   Started container cron
+2026-11-28T19:03:06Z   Normal   Completed           glpi-cron-29931543         Job completed
+2026-11-28T19:06:00Z   Normal   SuccessfulCreate    glpi-cron-29931546         Created pod: glpi-cron-29931546-xvlhl
+2026-11-28T19:06:00Z   Normal   Scheduled           glpi-cron-29931546-xvlhl   Successfully assigned glpi-prod/glpi-cron-29931546-xvlhl to wrk10
+2026-11-28T19:06:01Z   Normal   Pulling             glpi-cron-29931546-xvlhl   Pulling image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5"
+2026-11-28T19:06:02Z   Normal   Started             glpi-cron-29931546-xvlhl   Started container cron
+2026-11-28T19:06:02Z   Normal   Created             glpi-cron-29931546-xvlhl   Created container: cron
+2026-11-28T19:06:02Z   Normal   Pulled              glpi-cron-29931546-xvlhl   Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.082s (1.082s including waiting). Image size: 326544092 bytes.
+2026-11-28T19:06:06Z   Normal   Completed           glpi-cron-29931546         Job completed
+2026-11-28T19:09:00Z   Normal   SuccessfulCreate    glpi-cron-29931549         Created pod: glpi-cron-29931549-j75zw
+2026-11-28T19:09:00Z   Normal   Scheduled           glpi-cron-29931549-j75zw   Successfully assigned glpi-prod/glpi-cron-29931549-j75zw to wrk10
+2026-11-28T19:09:01Z   Normal   Pulling             glpi-cron-29931549-j75zw   Pulling image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5"
+2026-11-28T19:09:03Z   Normal   Started             glpi-cron-29931549-j75zw   Started container cron
+2026-11-28T19:09:03Z   Normal   Created             glpi-cron-29931549-j75zw   Created container: cron
+2026-11-28T19:09:03Z   Normal   Pulled              glpi-cron-29931549-j75zw   Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.113s (2.034s including waiting). Image size: 326544092 bytes.
+2026-11-28T19:09:07Z   Normal   Completed           glpi-cron-29931549         Job completed
+2026-11-28T19:12:00Z   Normal   Scheduled           glpi-cron-29931552-jzvbs   Successfully assigned glpi-prod/glpi-cron-29931552-jzvbs to wrk10
+2026-11-28T19:12:00Z   Normal   SuccessfulCreate    glpi-cron-29931552         Created pod: glpi-cron-29931552-jzvbs
+2026-11-28T19:12:01Z   Normal   Pulling             glpi-cron-29931552-jzvbs   Pulling image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5"
+2026-11-28T19:12:02Z   Normal   Pulled              glpi-cron-29931552-jzvbs   Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.046s (1.046s including waiting). Image size: 326544092 bytes.
+2026-11-28T19:12:02Z   Normal   Created             glpi-cron-29931552-jzvbs   Created container: cron
+2026-11-28T19:12:02Z   Normal   Started             glpi-cron-29931552-jzvbs   Started container cron
+2026-11-28T19:12:06Z   Normal   Completed           glpi-cron-29931552         Job completed
+2026-11-28T19:15:00Z   Normal   Scheduled           glpi-cron-29931555-ss6sk   Successfully assigned glpi-prod/glpi-cron-29931555-ss6sk to wrk12
+2026-11-28T19:15:00Z   Normal   SuccessfulCreate    glpi-cron-29931555         Created pod: glpi-cron-29931555-ss6sk
+2026-11-28T19:15:01Z   Normal   Pulling             glpi-cron-29931555-ss6sk   Pulling image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5"
+2026-11-28T19:15:02Z   Normal   Pulled              glpi-cron-29931555-ss6sk   Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.096s (1.096s including waiting). Image size: 326544092 bytes.
+2026-11-28T19:15:02Z   Normal   Created             glpi-cron-29931555-ss6sk   Created container: cron
+2026-11-28T19:15:02Z   Normal   Started             glpi-cron-29931555-ss6sk   Started container cron
+2026-11-28T19:15:06Z   Normal   Completed           glpi-cron-29931555         Job completed
+2026-11-28T19:18:00Z   Normal   SuccessfulCreate    glpi-cron-29931558         Created pod: glpi-cron-29931558-rdc6m
+2026-11-28T19:18:00Z   Normal   Scheduled           glpi-cron-29931558-rdc6m   Successfully assigned glpi-prod/glpi-cron-29931558-rdc6m to wrk12
+2026-11-28T19:18:01Z   Normal   Pulling             glpi-cron-29931558-rdc6m   Pulling image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5"
+2026-11-28T19:18:02Z   Normal   Created             glpi-cron-29931558-rdc6m   Created container: cron
+2026-11-28T19:18:02Z   Normal   Pulled              glpi-cron-29931558-rdc6m   Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.066s (1.066s including waiting). Image size: 326544092 bytes.
+2026-11-28T19:18:02Z   Normal   Started             glpi-cron-29931558-rdc6m   Started container cron
+2026-11-28T19:18:06Z   Normal   Completed           glpi-cron-29931558         Job completed
+2026-11-28T19:21:00Z   Normal   SuccessfulCreate    glpi-cron-29931561         Created pod: glpi-cron-29931561-fd6lw
+2026-11-28T19:21:00Z   Normal   Scheduled           glpi-cron-29931561-fd6lw   Successfully assigned glpi-prod/glpi-cron-29931561-fd6lw to wrk10
+2026-11-28T19:21:01Z   Normal   Pulling             glpi-cron-29931561-fd6lw   Pulling image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5"
+2026-11-28T19:21:03Z   Normal   Created             glpi-cron-29931561-fd6lw   Created container: cron
+2026-11-28T19:21:03Z   Normal   Pulled              glpi-cron-29931561-fd6lw   Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.022s (1.946s including waiting). Image size: 326544092 bytes.
+2026-11-28T19:21:03Z   Normal   Started             glpi-cron-29931561-fd6lw   Started container cron
+2026-11-28T19:21:07Z   Normal   Completed           glpi-cron-29931561         Job completed
+2026-11-28T19:24:00Z   Normal   Scheduled           glpi-cron-29931564-6wswq   Successfully assigned glpi-prod/glpi-cron-29931564-6wswq to wrk10
+2026-11-28T19:24:00Z   Normal   SuccessfulCreate    glpi-cron-29931564         Created pod: glpi-cron-29931564-6wswq
+2026-11-28T19:24:01Z   Normal   Pulling             glpi-cron-29931564-6wswq   Pulling image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5"
+2026-11-28T19:24:02Z   Normal   Created             glpi-cron-29931564-6wswq   Created container: cron
+2026-11-28T19:24:02Z   Normal   Started             glpi-cron-29931564-6wswq   Started container cron
+2026-11-28T19:24:02Z   Normal   Pulled              glpi-cron-29931564-6wswq   Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.077s (1.077s including waiting). Image size: 326544092 bytes.
+2026-11-28T19:24:05Z   Normal   Completed           glpi-cron-29931564         Job completed
+2026-11-28T19:27:00Z   Normal   Scheduled           glpi-cron-29931567-vmhpf   Successfully assigned glpi-prod/glpi-cron-29931567-vmhpf to wrk10
+2026-11-28T19:27:00Z   Normal   SuccessfulCreate    glpi-cron-29931567         Created pod: glpi-cron-29931567-vmhpf
+2026-11-28T19:27:01Z   Normal   Pulling             glpi-cron-29931567-vmhpf   Pulling image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5"
+2026-11-28T19:27:43Z   Normal   Created             glpi-cron-29931567-vmhpf   Created container: cron
+2026-11-28T19:27:43Z   Normal   Pulled              glpi-cron-29931567-vmhpf   Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.748s (42.336s including waiting). Image size: 326544092 bytes.
+2026-11-28T19:27:44Z   Normal   Started             glpi-cron-29931567-vmhpf   Started container cron
+2026-11-28T19:27:51Z   Normal   Completed           glpi-cron-29931567         Job completed
+2026-11-28T19:30:00Z   Normal   Scheduled           glpi-cron-29931570-nmf8d   Successfully assigned glpi-prod/glpi-cron-29931570-nmf8d to wrk11
+2026-11-28T19:30:00Z   Normal   SuccessfulCreate    glpi-cron-29931570         Created pod: glpi-cron-29931570-nmf8d
+2026-11-28T19:30:01Z   Normal   Pulling             glpi-cron-29931570-nmf8d   Pulling image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5"
+2026-11-28T19:30:02Z   Normal   Started             glpi-cron-29931570-nmf8d   Started container cron
+2026-11-28T19:30:02Z   Normal   Created             glpi-cron-29931570-nmf8d   Created container: cron
+2026-11-28T19:30:02Z   Normal   Pulled              glpi-cron-29931570-nmf8d   Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.098s (1.098s including waiting). Image size: 326544092 bytes.
+2026-11-28T19:30:06Z   Normal   Completed           glpi-cron-29931570         Job completed
+2026-11-28T19:33:00Z   Normal   Scheduled           glpi-cron-29931573-j67wh   Successfully assigned glpi-prod/glpi-cron-29931573-j67wh to wrk10
+2026-11-28T19:33:00Z   Normal   SuccessfulCreate    glpi-cron-29931573         Created pod: glpi-cron-29931573-j67wh
+2026-11-28T19:33:01Z   Normal   Pulling             glpi-cron-29931573-j67wh   Pulling image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5"
+2026-11-28T19:33:02Z   Normal   Started             glpi-cron-29931573-j67wh   Started container cron
+2026-11-28T19:33:02Z   Normal   Created             glpi-cron-29931573-j67wh   Created container: cron
+2026-11-28T19:33:02Z   Normal   Pulled              glpi-cron-29931573-j67wh   Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.057s (1.057s including waiting). Image size: 326544092 bytes.
+2026-11-28T19:33:06Z   Normal   SuccessfulDelete    glpi-cron                  (combined from similar events): Deleted job glpi-cron-29931564
+2026-11-28T19:33:06Z   Normal   Completed           glpi-cron-29931573         Job completed
+2026-11-28T19:36:00Z   Normal   Scheduled           glpi-cron-29931576-bnkqx   Successfully assigned glpi-prod/glpi-cron-29931576-bnkqx to wrk11
+2026-11-28T19:36:00Z   Normal   SuccessfulCreate    glpi-cron-29931576         Created pod: glpi-cron-29931576-bnkqx
+2026-11-28T19:36:01Z   Normal   Pulling             glpi-cron-29931576-bnkqx   Pulling image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5"
+2026-11-28T19:36:02Z   Normal   Started             glpi-cron-29931576-bnkqx   Started container cron
+2026-11-28T19:36:02Z   Normal   Created             glpi-cron-29931576-bnkqx   Created container: cron
+2026-11-28T19:36:02Z   Normal   Pulled              glpi-cron-29931576-bnkqx   Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.059s (1.059s including waiting). Image size: 326544092 bytes.
+2026-11-28T19:36:06Z   Normal   Completed           glpi-cron-29931576         Job completed
+2026-11-28T19:39:00Z   Normal   SuccessfulCreate    glpi-cron-29931579         Created pod: glpi-cron-29931579-chfj9
+2026-11-28T19:39:00Z   Normal   Scheduled           glpi-cron-29931579-chfj9   Successfully assigned glpi-prod/glpi-cron-29931579-chfj9 to wrk11
+2026-11-28T19:39:01Z   Normal   Pulling             glpi-cron-29931579-chfj9   Pulling image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5"
+2026-11-28T19:39:02Z   Normal   Pulled              glpi-cron-29931579-chfj9   Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.115s (1.115s including waiting). Image size: 326544092 bytes.
+2026-11-28T19:39:02Z   Normal   Created             glpi-cron-29931579-chfj9   Created container: cron
+2026-11-28T19:39:03Z   Normal   Started             glpi-cron-29931579-chfj9   Started container cron
+2026-11-28T19:39:07Z   Normal   Completed           glpi-cron-29931579         Job completed
+2026-11-28T19:42:00Z   Normal   Scheduled           glpi-cron-29931582-2twjx   Successfully assigned glpi-prod/glpi-cron-29931582-2twjx to wrk12
+2026-11-28T19:42:00Z   Normal   SuccessfulCreate    glpi-cron-29931582         Created pod: glpi-cron-29931582-2twjx
+2026-11-28T19:42:01Z   Normal   Pulling             glpi-cron-29931582-2twjx   Pulling image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5"
+2026-11-28T19:42:02Z   Normal   Started             glpi-cron-29931582-2twjx   Started container cron
+2026-11-28T19:42:02Z   Normal   Pulled              glpi-cron-29931582-2twjx   Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.5" in 1.006s (1.006s including waiting). Image size: 326544092 bytes.
+2026-11-28T19:42:02Z   Normal   Created             glpi-cron-29931582-2twjx   Created container: cron
+2026-11-28T19:42:06Z   Normal   Completed           glpi-cron-29931582         Job completed
+2026-11-28T19:43:57Z   Normal   ScalingReplicaSet   glpi                       Scaled up replica set glpi-6d8fbfb4d4 from 0 to 1
+2026-11-28T19:43:57Z   Normal   Scheduled           glpi-6d8fbfb4d4-jxgds      Successfully assigned glpi-prod/glpi-6d8fbfb4d4-jxgds to wrk9
+2026-11-28T19:43:57Z   Normal   SuccessfulCreate    glpi-6d8fbfb4d4            Created pod: glpi-6d8fbfb4d4-jxgds
+2026-11-28T19:43:58Z   Normal   Pulling             glpi-6d8fbfb4d4-jxgds      Pulling image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.6"
+2026-11-28T19:43:59Z   Normal   Started             glpi-6d8fbfb4d4-jxgds      Started container copy-public
+2026-11-28T19:43:59Z   Normal   Created             glpi-6d8fbfb4d4-jxgds      Created container: copy-public
+2026-11-28T19:43:59Z   Normal   Pulled              glpi-6d8fbfb4d4-jxgds      Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.6" in 1.101s (1.101s including waiting). Image size: 329587310 bytes.
+2026-11-28T19:44:03Z   Normal   Pulling             glpi-6d8fbfb4d4-jxgds      Pulling image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.6"
+2026-11-28T19:44:05Z   Normal   Pulled              glpi-6d8fbfb4d4-jxgds      Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.6" in 1.179s (1.179s including waiting). Image size: 329587310 bytes.
+2026-11-28T19:44:05Z   Normal   Created             glpi-6d8fbfb4d4-jxgds      Created container: php
+2026-11-28T19:44:05Z   Normal   Started             glpi-6d8fbfb4d4-jxgds      Started container php
+2026-11-28T19:44:05Z   Normal   Pulling             glpi-6d8fbfb4d4-jxgds      Pulling image "registry.exemplo.edu.br/dev/glpi/nginx-glpi:1.30.7-v1.0"
+2026-11-28T19:44:06Z   Normal   Pulled              glpi-6d8fbfb4d4-jxgds      Successfully pulled image "registry.exemplo.edu.br/dev/glpi/nginx-glpi:1.30.7-v1.0" in 965ms (965ms including waiting). Image size: 23129604 bytes.
+2026-11-28T19:44:06Z   Normal   Created             glpi-6d8fbfb4d4-jxgds      Created container: nginx
+2026-11-28T19:44:07Z   Normal   Started             glpi-6d8fbfb4d4-jxgds      Started container nginx
+2026-11-28T19:44:08Z   Normal   SuccessfulDelete    glpi-68d7b8bb66            Deleted pod: glpi-68d7b8bb66-zpgs7
+2026-11-28T19:44:08Z   Normal   ScalingReplicaSet   glpi                       Scaled down replica set glpi-68d7b8bb66 from 1 to 0
+2026-11-28T19:44:09Z   Normal   Killing             glpi-68d7b8bb66-zpgs7      Stopping container nginx
+2026-11-28T19:44:09Z   Normal   Killing             glpi-68d7b8bb66-zpgs7      Stopping container php
+2026-11-28T19:45:00Z   Normal   Scheduled           glpi-cron-29931585-gqvcb   Successfully assigned glpi-prod/glpi-cron-29931585-gqvcb to wrk9
+2026-11-28T19:45:00Z   Normal   SuccessfulCreate    glpi-cron-29931585         Created pod: glpi-cron-29931585-gqvcb
+2026-11-28T19:45:00Z   Normal   SuccessfulCreate    glpi-cron                  (combined from similar events): Created job glpi-cron-29931585
+2026-11-28T19:45:01Z   Normal   Pulling             glpi-cron-29931585-gqvcb   Pulling image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.6"
+2026-11-28T19:45:04Z   Normal   Pulled              glpi-cron-29931585-gqvcb   Successfully pulled image "registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.6" in 1.098s (3.085s including waiting). Image size: 329587310 bytes.
+2026-11-28T19:45:05Z   Normal   Created             glpi-cron-29931585-gqvcb   Created container: cron
+2026-11-28T19:45:05Z   Normal   Started             glpi-cron-29931585-gqvcb   Started container cron
+2026-11-28T19:45:10Z   Normal   Completed           glpi-cron-29931585         Job completed

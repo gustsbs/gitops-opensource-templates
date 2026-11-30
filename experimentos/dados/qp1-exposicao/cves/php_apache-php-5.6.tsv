@@ -1,0 +1,9 @@
+vulnerabilidade	pacote	versao_instalada	versao_corrigida	severidade
+CVE-2023-1380	linux-libc-dev	4.15.0-209.220	4.15.0-212.223	HIGH
+CVE-2023-1829	linux-libc-dev	4.15.0-209.220	4.15.0-210.221	HIGH
+CVE-2023-30456	linux-libc-dev	4.15.0-209.220	4.15.0-212.223	HIGH
+CVE-2023-31436	linux-libc-dev	4.15.0-209.220	4.15.0-212.223	HIGH
+CVE-2023-32233	linux-libc-dev	4.15.0-209.220	4.15.0-212.223	HIGH
+CVE-2023-32269	linux-libc-dev	4.15.0-209.220	4.15.0-211.222	HIGH
+CVE-2023-3567	linux-libc-dev	4.15.0-209.220	4.15.0-211.222	HIGH
+CVE-2023-52933	linux-libc-dev	4.15.0-209.220	4.15.0-211.222	HIGH

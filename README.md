@@ -64,6 +64,7 @@ infra/                        equipe que opera a plataforma
 ├── gitops-wordpress/         base comum + overlay por site, component de temas, gerador de sites
 └── argocd/                   AppProjects, Applications, ApplicationSet, Image Updater
 laboratorio/                  reprodução local em MicroK8s (Argo CD lendo o Git)
+experimentos/                 scripts de coleta e dados anonimizados das correções aplicadas em produção
 ferramentas/                  personalização dos valores de exemplo e validação dos manifestos
 ```
 

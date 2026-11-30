@@ -1,0 +1,10 @@
+grupo	imagem	sites	so	criticas	criticas_com_correcao	altas	altas_com_correcao	criticas_x_sites	digest	criada_em
+legado	registry.exemplo.edu.br/legado/web/php:php7.4c-nginx	297	alpine 3.14.10	0	0	0	0	0	sha256:53b6ef1394e4	2025-08-05
+legado	registry.exemplo.edu.br/legado/web/php:php8.4e-nginx	118	alpine 3.22.1	77	77	411	411	9086	sha256:f0b75862a14f	2025-10-06
+legado	registry.exemplo.edu.br/legado/web/php:php8.4f-nginx	14	alpine 3.22.2	76	76	408	408	1064	sha256:0bdf7a7cb9e4	2025-11-05
+legado	registry.exemplo.edu.br/legado/web/php:php8.4-nginx	1	alpine 3.22.1	309	309	1033	1033	309	sha256:867d83d60b82	2025-07-25
+legado	registry.exemplo.edu.br/legado/web/php:apache-php-5.6	1	ubuntu 18.04	0	0	8	8	0	sha256:4cac79794b3a	2023-04-25
+modelo-antes-E4	registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.12-v1.0	421	alpine 3.24.3	0	0	25	25	0	sha256:ff6a092bebc4	2026-10-27
+modelo	registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0	421	alpine 3.24.4	0	0	7	7	0	sha256:eb823acf517e	2026-11-28
+modelo	registry.exemplo.edu.br/dev/wordpress/nginx-wordpress:1.30.7-v1.0	421	alpine 3.24.4	0	0	7	7	0	sha256:6cd767f85f7d	2026-11-20
+modelo	registry.exemplo.edu.br/dev/wordpress/redis-wordpress:8.8.3-v1.0	421	alpine 3.23.6	0	0	3	3	0	sha256:f4b6bbc83f14	2026-10-27

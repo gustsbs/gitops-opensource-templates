@@ -1,0 +1,2 @@
+    420 registry.exemplo.edu.br/dev/wordpress/nginx-wordpress:1.30.7-v1.0
+      2 registry.exemplo.edu.br/externo/app-propria/nginx:1.30.4-v1.2

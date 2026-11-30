@@ -1,0 +1,8 @@
+vulnerabilidade	pacote	versao_instalada	versao_corrigida	severidade
+CVE-2026-11979	libxml2	2.13.9-r2	2.13.9-r5	HIGH
+CVE-2026-86138	libxml2	2.13.9-r2	2.13.9-r4	HIGH
+CVE-2026-86139	libxml2	2.13.9-r2	2.13.9-r4	HIGH
+CVE-2026-86140	libxml2	2.13.9-r2	2.13.9-r4	HIGH
+CVE-2026-86142	libxml2	2.13.9-r2	2.13.9-r4	HIGH
+CVE-2026-86143	libxml2	2.13.9-r2	2.13.9-r4	HIGH
+CVE-2026-86144	libxml2	2.13.9-r2	2.13.9-r3	HIGH

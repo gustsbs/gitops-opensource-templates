@@ -1,0 +1,10 @@
+2026-11-20T12:55:12Z	wrk13	Container image "registry.exemplo.edu.br/dev/wordpress/nginx-wordpress:1.30.7-v1.0" already present on machine
+2026-11-20T12:55:11Z	wrk11	Container image "registry.exemplo.edu.br/dev/wordpress/nginx-wordpress:1.30.7-v1.0" already present on machine
+2026-11-20T12:51:23Z	wrk9	Successfully pulled image "registry.exemplo.edu.br/dev/wordpress/nginx-wordpress:1.30.7-v1.0" in 4.264s (4.264s including waiting). Image size: 23130274 bytes.
+2026-11-20T12:51:35Z	wrk12	Successfully pulled image "registry.exemplo.edu.br/dev/wordpress/nginx-wordpress:1.30.7-v1.0" in 3.81s (3.81s including waiting). Image size: 23130274 bytes.
+2026-11-20T12:51:19Z	wrk10	Successfully pulled image "registry.exemplo.edu.br/dev/wordpress/nginx-wordpress:1.30.7-v1.0" in 3.59s (3.59s including waiting). Image size: 23130274 bytes.
+2026-11-20T12:51:31Z	wrk8	Successfully pulled image "registry.exemplo.edu.br/dev/wordpress/nginx-wordpress:1.30.7-v1.0" in 4.176s (4.176s including waiting). Image size: 23130274 bytes.
+2026-11-20T12:51:22Z	wrk13	Successfully pulled image "registry.exemplo.edu.br/dev/wordpress/nginx-wordpress:1.30.7-v1.0" in 4.524s (4.524s including waiting). Image size: 23130274 bytes.
+2026-11-20T12:51:34Z	wrk11	Container image "registry.exemplo.edu.br/dev/wordpress/nginx-wordpress:1.30.7-v1.0" already present on machine
+2026-11-20T12:51:19Z	wrk11	Successfully pulled image "registry.exemplo.edu.br/dev/wordpress/nginx-wordpress:1.30.7-v1.0" in 3.799s (3.799s including waiting). Image size: 23130274 bytes.
+2026-11-20T12:51:36Z	wrk13	Container image "registry.exemplo.edu.br/dev/wordpress/nginx-wordpress:1.30.7-v1.0" already present on machine

@@ -10,3 +10,8 @@ personalizar.env
 
 # Verificacao de anonimizacao: uso local do mantenedor, fora do repositorio publico
 ferramentas/verificar-anonimizacao.sh
+
+# Saídas locais dos scripts de experimentos/
+evidencias/
+resultados-*/
+.trivy-cache/

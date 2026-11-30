@@ -5,6 +5,9 @@ versões seguem [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
 ## [Não lançado]
 
+### Adicionado
+- `experimentos/`: scripts de coleta (estado dos sites e do GLPI, sondas HTTP, monitor do cluster, varredura com Trivy) e dados anonimizados das correções E1 a E5 e da varredura de exposição (QP1), usados no artigo do SBRC 2027.
+
 ## [1.0.0] - 2026-11-20
 
 ### Adicionado

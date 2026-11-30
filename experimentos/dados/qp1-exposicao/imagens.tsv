@@ -1,0 +1,10 @@
+# grupo	imagem	sites
+legado	registry.exemplo.edu.br/legado/web/php:php7.4c-nginx	297
+legado	registry.exemplo.edu.br/legado/web/php:php8.4e-nginx	118
+legado	registry.exemplo.edu.br/legado/web/php:php8.4f-nginx	14
+legado	registry.exemplo.edu.br/legado/web/php:php8.4-nginx	1
+legado	registry.exemplo.edu.br/legado/web/php:apache-php-5.6	1
+modelo-antes-E4	registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.12-v1.0	421
+modelo	registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.13-v1.0	421
+modelo	registry.exemplo.edu.br/dev/wordpress/nginx-wordpress:1.30.7-v1.0	421
+modelo	registry.exemplo.edu.br/dev/wordpress/redis-wordpress:8.8.3-v1.0	421

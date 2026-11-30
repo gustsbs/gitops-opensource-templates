@@ -1,0 +1,3 @@
+glpi-teste	glpi-cron	registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.4-build-25 
+glpi-hml	glpi-cron	registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.3 
+glpi-prod	glpi-cron	registry.exemplo.edu.br/dev/glpi/php-glpi:11.0.11-v1.3 

@@ -1,0 +1,2 @@
+    439 registry.exemplo.edu.br/dev/wordpress/php-wordpress:8.5.12-v1.0
+      2 registry.exemplo.edu.br/externo/app-propria/wordpress:v7
