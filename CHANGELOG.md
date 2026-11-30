@@ -5,6 +5,8 @@ versões seguem [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
 ## [Não lançado]
 
+## [1.1.0] - 2026-11-30
+
 ### Adicionado
 - `experimentos/`: scripts de coleta (estado dos sites e do GLPI, sondas HTTP, monitor do cluster, varredura com Trivy) e dados anonimizados das correções E1 a E5 e da varredura de exposição (QP1), usados no artigo do SBRC 2027.
 
@@ -20,5 +22,6 @@ versões seguem [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 - Laboratório local em MicroK8s (`laboratorio/`): overlays que reaproveitam os templates, MariaDB simulando o banco externo, segredos selados e Argo CD lendo o Git.
 - `laboratorio/coletar-evidencias.sh`: relatório da validação (estado das Applications, segredos selados, resposta HTTP e testes de drift cronometrados).
 
-[Não lançado]: https://github.com/gustsbs/gitops-opensource-templates/compare/v1.0.0...HEAD
+[Não lançado]: https://github.com/gustsbs/gitops-opensource-templates/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/gustsbs/gitops-opensource-templates/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/gustsbs/gitops-opensource-templates/releases/tag/v1.0.0
