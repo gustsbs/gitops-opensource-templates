@@ -1,0 +1,14 @@
+# evento	momento	componente	imagem@digest (a que executava nos pods, conforme as evidências)
+E1	antes	legado-php7.4c	registry.exemplo.edu.br/legado/web/php@sha256:53b6ef1394e4acd53e30d2195a7a54ec6a8ff18f28446c009b5db0fb2431eaa0
+E1	antes	legado-php8.4e	registry.exemplo.edu.br/legado/web/php@sha256:f0b75862a14ffb271658436a16fa791113b740cc1c5cced96cbec426c1e8fc5a
+E1	antes	legado-php8.4f	registry.exemplo.edu.br/legado/web/php@sha256:0bdf7a7cb9e40ec23c6147e832bcb1623b2b19c0022fc5d9e5378d8b03352ec1
+E1	antes	legado-php8.4	registry.exemplo.edu.br/legado/web/php@sha256:867d83d60b827cf07c286704bfaab9d74641e68dde55db037db53418b5385a9d
+E1	antes	legado-apache-php5.6	registry.exemplo.edu.br/legado/web/php@sha256:4cac79794b3a3433c18f9af9c5718991f0b4c3185add99667c6036939e16a91f
+E1/E4	depois/antes	php-wordpress:8.5.12	registry.exemplo.edu.br/dev/wordpress/php-wordpress@sha256:ff6a092bebc48e26255a333956bdda4dd8f602afc1761a9ca53747f0fa8cd42a
+E4	depois	php-wordpress:8.5.13	registry.exemplo.edu.br/dev/wordpress/php-wordpress@sha256:eb823acf517e6f3617efeade7db66ac98e9c3bfcc14249195ef9f84dd888fbe5
+E2	antes	nginx-wordpress:1.30.6	registry.exemplo.edu.br/dev/wordpress/nginx-wordpress@sha256:0231e34488893bd14b050aff613999df894a0edcd6abf8b4174370cab9b31f04
+E2	depois	nginx-wordpress:1.30.7	registry.exemplo.edu.br/dev/wordpress/nginx-wordpress@sha256:6cd767f85f7dc41b9979152c19304fe8c7373d12acdefb3359b4726bf9e2494e
+E3	antes	nginx-glpi:1.30.6	registry.exemplo.edu.br/dev/glpi/nginx-glpi@sha256:f0d2434982c6804330180ef18b539a099b07ac8e883efd19d0635f59e94e4176
+E3/E5	depois/antes	nginx-glpi:1.30.7	registry.exemplo.edu.br/dev/glpi/nginx-glpi@sha256:8fbdedbc12a65c7c731c3d0b272f0ff4eb9aefaf52679a59b611a0da584bbb8f
+E5	antes	php-glpi:v1.4-build-27	registry.exemplo.edu.br/dev/glpi/php-glpi@sha256:8154f03ff4e0db1de6b1812328e43f2670e82428806d7dea5ee49dce71e65aa1
+E5	depois	php-glpi:v1.6	registry.exemplo.edu.br/dev/glpi/php-glpi@sha256:8e2df50e712ed5b505032d7dcc10ad7de3a84adc3cf8e858db6d181ae9156100

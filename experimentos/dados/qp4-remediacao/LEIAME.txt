@@ -1,0 +1,12 @@
+Versão do PHP e do nginx lida dentro de cada imagem, pelo digest que os pods
+executavam antes e depois de cada evento (scripts/verificar-versoes.sh, 08/12/2026).
+Como 100% dos pods da frota padronizada executavam esses digests (ver resumo-digests
+de cada evento), a versão da imagem é a versão em execução.
+
+Nota sobre legado-apache-php-5.6: o comando "php" da imagem é o 8.2.5 (CLI), mas o
+Apache carrega o módulo libphp5.6.so: as páginas eram servidas pelo PHP 5.6.
+
+Primeira versão corrigida, segundo os avisos oficiais:
+- E1: CVE-2026-109618 e CVE-2026-109619 -> PHP 8.5.12, 8.4.27, 8.3.36, 8.2.35 (21/10/2026)
+- E2/E3: nove CVEs do ramo estável do nginx, entre elas CVE-2026-123007 -> nginx 1.30.7 (18/11/2026)
+- E4/E5: 17 advisories do php-src (7 críticos) -> PHP 8.5.13 (19/11/2026)

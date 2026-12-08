@@ -16,6 +16,7 @@ operados com os templates deste repositório.
 | E3 | 20/11 | nginx 1.30.7 | GLPI: teste, homologação e produção | `e3-glpi-nginx-1.30.7/` |
 | E4 | 28/11 | PHP 8.5.13 | 421 sites no modelo | `e4-wordpress-php-8.5.13/` |
 | E5 | 28/11 | PHP 8.5.13 | GLPI: teste, homologação e produção | `e5-glpi-php-8.5.13/` |
+| QP4 | 08/12 | — (versão do PHP e do nginx em cada imagem, antes e depois de cada evento) | E1 a E5 | `qp4-remediacao/` |
 
 ## Scripts (`scripts/`)
 
@@ -32,6 +33,7 @@ em `./evidencias/` (variável `EVID`). Os padrões seguem os nomes dos templates
 | `montar-amostra.sh <coleta-antes>` | amostra da sonda: ~3 sites por lote de 25, mais canários e portais | E4 |
 | `monitorar-cluster.sh <rotulo>` | CPU e memória dos nós a cada 15 s e, ao parar, os eventos de *pull* de imagem | E2, E4 |
 | `trivy-exposicao.sh [imagens.tsv]` | CVEs críticas e altas por imagem (Trivy em contêiner) | QP1 |
+| `verificar-versoes.sh [imagens.tsv]` | versão do PHP e do nginx dentro de cada imagem, pelo digest | QP4 |
 | `sincronizar-em-ondas.sh` | **aplica** a mudança: sincroniza em lotes as Applications OutOfSync e grava `ondas-<data>.csv` | E2, E4 |
 
 `sincronizar-em-ondas.sh` é o único que altera o cluster: pede ao Argo CD a
@@ -74,6 +76,7 @@ produção por *merge request*; `coleta-glpi.sh` roda a cada etapa e
 | Taxa de sucesso | `ondas-*.csv`, `dry-run.txt`, `*/resumo-argocd.txt` |
 | Indisponibilidade (hosts com HTTP pior que na linha de base) | `*-antes/http.tsv` × `*-depois/http.tsv` ou `http-depois-com-reteste.tsv` |
 | Janela de troca por site (E4) | `sonda-ondas-*/<host>.tsv`, `sonda-ondas-*/resumo.tsv` |
+| Remediação (versão corrigida em execução) | `qp4-remediacao/versoes.tsv` × digests em execução de cada evento |
 | Rastreabilidade (digest em execução = publicado) | `*/resumo-digests.txt`, `*/pods-*.tsv`, `*/resumo-imagens.tsv` (GLPI) |
 | Carga e reaproveitamento de cache | `top-nodes*.tsv`, `eventos-pull*.tsv` |
 

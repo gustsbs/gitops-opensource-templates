@@ -5,6 +5,9 @@ versões seguem [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
 ## [Não lançado]
 
+### Adicionado
+- `experimentos/scripts/verificar-versoes.sh` e `experimentos/dados/qp4-remediacao/`: versão do PHP e do nginx em cada imagem, antes e depois de cada evento, para verificar a remediação (QP4).
+
 ## [1.1.0] - 2026-11-30
 
 ### Adicionado
