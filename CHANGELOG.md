@@ -5,6 +5,8 @@ versões seguem [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
 ## [Não lançado]
 
+## [1.2.0] - 2026-12-09
+
 ### Adicionado
 - `experimentos/scripts/verificar-versoes.sh` e `experimentos/dados/qp4-remediacao/`: versão do PHP e do nginx em cada imagem, antes e depois de cada evento, para verificar a remediação (QP4).
 
@@ -25,6 +27,7 @@ versões seguem [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 - Laboratório local em MicroK8s (`laboratorio/`): overlays que reaproveitam os templates, MariaDB simulando o banco externo, segredos selados e Argo CD lendo o Git.
 - `laboratorio/coletar-evidencias.sh`: relatório da validação (estado das Applications, segredos selados, resposta HTTP e testes de drift cronometrados).
 
-[Não lançado]: https://github.com/gustsbs/gitops-opensource-templates/compare/v1.1.0...HEAD
+[Não lançado]: https://github.com/gustsbs/gitops-opensource-templates/compare/v1.2.0...HEAD
+[1.2.0]: https://github.com/gustsbs/gitops-opensource-templates/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/gustsbs/gitops-opensource-templates/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/gustsbs/gitops-opensource-templates/releases/tag/v1.0.0
