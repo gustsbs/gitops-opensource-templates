@@ -1,6 +1,6 @@
 # GitOps Open Source Templates
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24676866.svg)](https://doi.org/10.5281/zenodo.24676866)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25027586.svg)](https://doi.org/10.5281/zenodo.25027586)
 [![Licença: Apache-2.0](https://img.shields.io/badge/licen%C3%A7a-Apache--2.0-blue.svg)](LICENSE)
 
 Templates de uma **arquitetura modular de Infraestrutura como Código** para
@@ -117,15 +117,16 @@ shellcheck a cada push e pull request.
 
 ## Como citar
 
-Versão 1.1.0 arquivada no Zenodo: [doi.org/10.5281/zenodo.24676866](https://doi.org/10.5281/zenodo.24676866)
-(versão 1.0.0: [doi.org/10.5281/zenodo.24407741](https://doi.org/10.5281/zenodo.24407741)).
+Versão 1.2.0 arquivada no Zenodo: [doi.org/10.5281/zenodo.25027586](https://doi.org/10.5281/zenodo.25027586)
+(versão 1.1.0: [doi.org/10.5281/zenodo.24676866](https://doi.org/10.5281/zenodo.24676866);
+versão 1.0.0: [doi.org/10.5281/zenodo.24407741](https://doi.org/10.5281/zenodo.24407741)).
 
 ABNT:
 
 > SANTOS, Gustavo Starepravo de Brito dos. **GitOps Open Source Templates**:
 > arquitetura modular de Infraestrutura como Código para GLPI e WordPress.
-> Versão 1.1.0. [*S. l.*]: Zenodo, 2026. Software. DOI: 10.5281/zenodo.24676866.
-> Disponível em: https://doi.org/10.5281/zenodo.24676866.
+> Versão 1.2.0. [*S. l.*]: Zenodo, 2026. Software. DOI: 10.5281/zenodo.25027586.
+> Disponível em: https://doi.org/10.5281/zenodo.25027586.
 
 Outros formatos (APA, BibTeX): botão **"Cite this repository"** do GitHub,
 gerado a partir do [`CITATION.cff`](CITATION.cff).

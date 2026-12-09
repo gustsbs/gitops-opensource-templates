@@ -4,8 +4,11 @@ title: "GitOps Open Source Templates: arquitetura modular de Infraestrutura como
 type: software
 version: 1.2.0
 date-released: "2026-12-09"
-doi: 10.5281/zenodo.24676866
+doi: 10.5281/zenodo.25027586
 identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25027586
+    description: Versão 1.2.0 arquivada no Zenodo
   - type: doi
     value: 10.5281/zenodo.24676866
     description: Versão 1.1.0 arquivada no Zenodo
